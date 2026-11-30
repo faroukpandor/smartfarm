@@ -661,3 +661,18 @@ These are planning prompts, not legal classifications or permission to operate:
 - **Tier C — permanent/high-capital attractions:** amusement rides, waterpark infrastructure, new pools, major structures, significant earthworks or new utility networks. Require early written planning and environmental screening, qualified design, safety engineering, water/energy/waste analysis, capital and lifecycle appraisal, and owner-approved professional appointments. Amusement parks are specifically listed in Schedule 1 item 13(d) of the Environmental Assessment Regulations 2012; do not assume a large attraction can be treated as a simple low-impact pilot.
 
 A temporary pilot is not automatically exempt from land-use, public health, safety, insurance or other legal requirements. Obtain authority confirmation for the actual activity and site before opening to the public.
+
+
+## 18. Project repository and operating-record lineage — 30 November 2026
+
+A dedicated private project repository is now established: [faroukpandor/SETLHAREFARMS](https://github.com/faroukpandor/SETLHAREFARMS). Use it as the authoritative home for Setlhare-specific evidence, land/site document tracking, project decisions, owner-approved deliverables, feasibility, compliance, procurement controls and handovers.
+
+The system boundaries are deliberate:
+- **SmartFarm:** shared agricultural methods, reusable farm-management models and cross-project research. This strategy remains the shared concept/research reference.
+- **SETLHAREFARMS:** project-specific evidence, decisions, site records and approved deliverables for this opportunity.
+- **AgriSage360:** reusable agricultural intelligence and decision-support capability.
+- **AgriSolutions:** reusable implementation and field-service capability, subject to a separately agreed scope.
+
+The project repository now contains an [evidence register](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/registers/EVIDENCE-REGISTER.md), [document register](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/registers/DOCUMENT-REGISTER.md), [decision log](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/registers/DECISION-LOG.md), [commercial feasibility framework](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/feasibility/COMMERCIAL-FEASIBILITY-FRAMEWORK.md), [compliance register](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/compliance/COMPLIANCE-AND-PROFESSIONAL-ADVICE-REGISTER.md), [supplier evaluation framework](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/procurement/SUPPLIER-EVALUATION-FRAMEWORK.md), [phased roadmap](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/roadmap/PHASED-DEVELOPMENT-ROADMAP.md), and [project handover](https://github.com/faroukpandor/SETLHAREFARMS/blob/main/docs/PROJECT-HANDOVER.md).
+
+These operating documents are frameworks, not proof of property rights, approvals, market demand, supplier qualification or owner decisions. No appointment, agreed fee, budget, supplier mandate, procurement authority or project approval is created. BWP 10,000/month remains a negotiation target only. Keep owner-confidential land, financial and personal records out of shared SmartFarm material; link to the private project record instead.
