@@ -36,3 +36,14 @@ The feature is not merged or deployed. Typecheck, focused tests, production buil
 **Canonical research PR:** https://github.com/faroukpandor/AGRISAGE/pull/113  
 **Code PR:** https://github.com/faroukpandor/AGRISAGE/pull/114  
 **Notion business-plan record:** https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622 — title and key executive, market, operations, procurement and revenue sections updated with the regulatory HOLD, no-procurement/no-cultivation/no-sales controls, and links to PRs #113/#114. A few legacy template placeholders remain; the page is not a fully rewritten business plan.
+
+
+## Regulatory and research correspondence pack — 2 Dec 2026
+
+Draft, unsent correspondence has been added to the AgriSage360 research PR:
+- `docs/policy/BOTSWANA_AZOLLA_REGULATORY_REVIEW_AND_FEED_SECURITY_ENGAGEMENT_PACK.md`
+- Included in [AGRISAGE PR #113](https://github.com/faroukpandor/AGRISAGE/pull/113).
+
+The pack contains (1) a request to the Ministry of Lands and Agriculture / Department of Plant Health (NPPO) for written legal and taxonomic interpretation, current schedules and any lawful contained-research route; (2) a research-scoping request for NARDI and BUAN; and (3) a neutral data/specification request template for feed suppliers. It makes no allegation of industry influence and has not been sent. Verify all addressees and contact routes before dispatch.
+
+Official routing sources used: Government of Botswana Ministry of Lands and Agriculture, IPPC Botswana NPPO, NARDI, BUAN research portal and Ministry of Water and Human Settlement.
