@@ -1,0 +1,23 @@
+# SmartFarm cross-reference: Botswana Azolla and drought-feed research
+
+**Date:** 2 December 2026  
+**Authority:** AgriSage360 / AGRISAGE holds the complete legal and scientific research record. This file is an operational pointer only.
+
+## Current decision
+- Azolla is **HOLD** for physical activity. Botswana's Plant Protection Regulations S.I. 58 of 2009 list Azolla in the First Schedule of import-prohibited plants. The Aquatic Weeds (Control) Act, Cap. 34:04, schedules *Azolla filiculoides* and section 3 prohibits importing or moving scheduled aquatic weeds within Botswana.
+- Do not import, move, cultivate, distribute, sell or release Azolla unless written authorisation and legal advice confirm the activity is lawful.
+- Do not introduce Azolla into Gaborone Dam or any public waterbody.
+- Do not rely on the 40–50% feed-cost reduction claim or assert feed-company sponsorship of the prohibition without evidence.
+
+## Operational research priorities
+1. Develop drought-feed calendars and demonstration protocols for locally suitable lablab, forage sorghum, cowpea / haulms, pearl millet, lucerne where water economics support it, and other approved local fodders.
+2. Record yields on a dry-matter basis, water use, labour, conservation losses, storage quality and delivered cost.
+3. Compare feed ingredients using laboratory composition and cost per unit of digestible protein / metabolisable energy, not fresh weight.
+4. Consider duckweed and insect protein only after species, substrate, biosecurity, environmental and feed-regulatory clearance.
+5. Any Azolla or aquatic biomass evaporation experiment must be independently contained, non-connected to natural or public waters, regulator-approved and monitored for evapotranspiration, dissolved oxygen, nutrients and safe biomass disposal.
+
+## Handover
+- Canonical research: https://github.com/faroukpandor/AGRISAGE
+- Linear programme: AgriSage360 — Product & Intelligence; related regulatory work FAR-187.
+- Existing Notion business plan: https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622 — marked HOLD and updated with current evidence.
+- No field trial, procurement, import, movement or public-water intervention is authorised by this note.
