@@ -35,4 +35,4 @@ The feature is not merged or deployed. Typecheck, focused tests, production buil
 
 **Canonical research PR:** https://github.com/faroukpandor/AGRISAGE/pull/113  
 **Code PR:** https://github.com/faroukpandor/AGRISAGE/pull/114  
-**Notion business-plan record:** https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622 — title marked HOLD; content still awaiting a successful update.
+**Notion business-plan record:** https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622 — title and key executive, market, operations, procurement and revenue sections updated with the regulatory HOLD, no-procurement/no-cultivation/no-sales controls, and links to PRs #113/#114. A few legacy template placeholders remain; the page is not a fully rewritten business plan.
