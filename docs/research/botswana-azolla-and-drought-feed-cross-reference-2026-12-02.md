@@ -19,7 +19,7 @@
 ## Handover and record status
 - Canonical research: https://github.com/faroukpandor/AGRISAGE
 - Linear programme: AgriSage360 — Product & Intelligence; related regulatory work FAR-187.
-- Existing Notion business plan: https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622. **Update attempt on 2 December 2026 was blocked by Notion's workspace free-block limit; the page remains unmodified and its old business plan must be treated as superseded / HOLD.**
+- Existing Notion business plan: https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622. **Updated on 2 December 2026:** title and key executive, market, operations, procurement and revenue sections now carry the regulatory HOLD and no-procurement/no-cultivation/no-sales controls, with links to PRs #113/#114. Some legacy template placeholders remain; the page is not yet a fully rewritten business plan.
 - No field trial, procurement, import, movement or public-water intervention is authorised by this note.
 
 
