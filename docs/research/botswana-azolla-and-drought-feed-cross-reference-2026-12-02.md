@@ -16,8 +16,8 @@
 4. Consider duckweed and insect protein only after species, substrate, biosecurity, environmental and feed-regulatory clearance.
 5. Any Azolla or aquatic biomass evaporation experiment must be independently contained, non-connected to natural or public waters, regulator-approved and monitored for evapotranspiration, dissolved oxygen, nutrients and safe biomass disposal.
 
-## Handover
+## Handover and record status
 - Canonical research: https://github.com/faroukpandor/AGRISAGE
 - Linear programme: AgriSage360 — Product & Intelligence; related regulatory work FAR-187.
-- Existing Notion business plan: https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622 — marked HOLD and updated with current evidence.
+- Existing Notion business plan: https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622. **Update attempt on 2 December 2026 was blocked by Notion's workspace free-block limit; the page remains unmodified and its old business plan must be treated as superseded / HOLD.**
 - No field trial, procurement, import, movement or public-water intervention is authorised by this note.
