@@ -21,3 +21,18 @@
 - Linear programme: AgriSage360 — Product & Intelligence; related regulatory work FAR-187.
 - Existing Notion business plan: https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622. **Update attempt on 2 December 2026 was blocked by Notion's workspace free-block limit; the page remains unmodified and its old business plan must be treated as superseded / HOLD.**
 - No field trial, procurement, import, movement or public-water intervention is authorised by this note.
+
+
+## Feed economics calculator implementation handover — 2 Dec 2026
+
+AgriSage360 now has a first working code deliverable in draft PR [#114 — Feed Economics Calculator](https://github.com/faroukpandor/AGRISAGE/pull/114). It is integrated into the existing Agricultural Benchmark Lab and contains:
+- A TypeScript calculation service for cost/kg dry matter, digestible protein and metabolisable energy.
+- A browser-local two-product comparison UI with blank inputs and no invented prices or nutrient values.
+- Unit tests for calculations, invalid values, zero denominators and additional costs.
+- A methodology / safety-boundary note at `docs/research/FEED-ECONOMICS-CALCULATOR.md`.
+
+The feature is not merged or deployed. Typecheck, focused tests, production build and full verification remain required. It does not formulate rations or establish legal/feed safety. Azolla remains HOLD pending written regulator clearance; duckweed is not presumed exempt.
+
+**Canonical research PR:** https://github.com/faroukpandor/AGRISAGE/pull/113  
+**Code PR:** https://github.com/faroukpandor/AGRISAGE/pull/114  
+**Notion business-plan record:** https://app.notion.com/p/a1acdb5b3b3e4ea5b9fb996ea972e622 — title marked HOLD; content still awaiting a successful update.
