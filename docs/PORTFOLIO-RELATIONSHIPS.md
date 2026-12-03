@@ -1,29 +1,33 @@
 # smartfarm — Portfolio Relationship Note
 
-**Current classification:** REQUIRES REVIEW — this note is a discovery aid, not an ownership or authorization claim.
+**Classification:** VERIFIED — reusable farm operations system within the user's agricultural portfolio.  
+**Evidence:** Repository README describes SmartFarm as an offline-first farm operating system and reusable farm-management core intended to underpin the AgriSage360 ecosystem. The README explicitly assigns SmartFarm the operational system-of-record role and AgriSage360 the intelligence/advisory/field-services/enterprise role.
 
-## Role hypothesis
-Agriculture-related repository; determine whether it is original work, a fork or a reference project.
+## Role and ownership boundaries
 
-## Central register
-[Cross-Repository Relationship Registry](https://github.com/faroukpandor/faroukpandor.github.io/blob/main/docs/REPOSITORY-RELATIONSHIP-REGISTRY.md)
+- **SmartFarm:** farm operational system of record — farm/field/crop/livestock/inventory/task/irrigation/expense/sales records, offline capture and export.
+- **AgriSage360:** agricultural intelligence, research, domain knowledge, feed economics, market/procurement intelligence and advisory workflows.
+- **AgriSolutions:** consented physical-world extension, field operations, farmer training, inspections and implementation.
+- **AnimalSphere:** proposed animal-science/nutrition knowledge and professional review capability; no corresponding repository was found in the current GitHub repository search, so do not create or assume one.
+- **MOKORO Enterprise OS:** portfolio governance and cross-enterprise commercial orchestration where appropriate.
 
-## Related repositories to compare
-- [AGRISAGE](https://github.com/faroukpandor/AGRISAGE)
-- [AGRINEXUS](https://github.com/faroukpandor/AGRINEXUS)
-- [AnimalHealth](https://github.com/faroukpandor/AnimalHealth)
-- [MOKORO Enterprise OS](https://github.com/faroukpandor/MOKORO-ENTERPRISE-OS) — portfolio governance and shared standards
-- [MOKORO Digital Growth Engine](https://github.com/faroukpandor/MOKORO---Digital-Growth-Engine) — digital implementation where appropriate
-- [Farouk Pandor public portfolio](https://github.com/faroukpandor/faroukpandor.github.io) — public routing and evidence layer
+## Fodder/forage integration
+
+The proposed SmartFarm data contract is documented in docs/BOTSWANA-FORAGE-AND-FEED-OPERATIONS-DATA-CONTRACT.md on the current review branch. It is documentation only. SmartFarm may eventually record farm-owned forage crop cycles, fodder batches, feed inventory movements and feeding events. It must not duplicate AgriSage360's supplier/buyer directory, public stock listings, market pricing or procurement workflow.
+
+The canonical fodder procurement specification is maintained in AgriSage360:
+https://github.com/faroukpandor/AGRISAGE/blob/main/docs/BOTSWANA-FODDER-MARKET-VALIDATION-AND-PROCUREMENT-PILOT.md
 
 ## Rules
-- Confirm repository owner, original source/upstream, license, enterprise/IP owner, deployment owner and change authority before substantive changes.
-- Do not infer ownership or commercial status from GitHub account access, repository name or visibility.
-- Do not reuse client/employer code, data, brand assets or workflows without explicit authorization.
-- Link to canonical implementations rather than duplicating applications. Keep similar-named repositories distinct until a documented decision is made.
-- No deployment is labelled live until the exact URL has been verified.
-- Keep secrets and customer/personal data out of source control.
-- Update this note and the central register whenever a new repository, deployment, dependency or ownership decision is confirmed.
+
+- Preserve offline-first behaviour, local data ownership, exportability and source provenance.
+- Link to canonical intelligence rather than copying it into a second application.
+- Keep exact farm coordinates, personal details and commercial quotations private.
+- Do not infer agronomic, nutritional, veterinary or legal approval from an operational record.
+- No ration formulation, diagnosis, feed-safety certification, permit approval or credit decision is automated by SmartFarm.
+- No schema migration or application feature is authorised by the documentation proposal.
+- No client/employer code, data, branding or workflows may be reused without explicit permission.
 
 ## Next action
-Inspect repository history, README, license, dependency manifest, deployment settings and related project links; then replace this hypothesis with an evidence-based classification.
+
+Review the forage/feed data contract against the implemented Dexie/Zod schema and existing offline/export tests. Implement only after a real farm workflow is validated and the smallest necessary data changes are specified.
