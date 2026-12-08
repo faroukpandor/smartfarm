@@ -39,3 +39,8 @@ React + Vite + TypeScript + Dexie/IndexedDB + Zustand + Zod.
 Tailwind CSS, React Hook Form and Recharts remain planned additions; they are not yet part of the implemented dependency set.
 
 See docs/PRODUCT-SPEC.md, docs/ARCHITECTURE.md, and docs/ROADMAP.md.
+
+
+## BioBoundary future integration
+
+See [BioBoundary predator-risk monitoring specification](docs/bioboundary-predator-risk-monitoring-spec.md). This is a proposed future data-model extension only; no pilot or implementation is active.
