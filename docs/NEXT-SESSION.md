@@ -27,3 +27,30 @@ The boundary is deliberate: SmartFarm records farm-owned operational facts offli
 **Next implementation remains gated:** verify the existing Fields + Production Units foundation and CI/build first; then reconcile the proposed fodder records with the actual Dexie/Zod schema, export contract and offline conflict behaviour. Add only the smallest fields needed by a real farm workflow, after a validated pilot. Keep exact locations and personal/commercial data private.
 
 Canonical procurement specification: https://github.com/faroukpandor/AGRISAGE/blob/main/docs/BOTSWANA-FODDER-MARKET-VALIDATION-AND-PROCUREMENT-PILOT.md
+
+
+## InfraDefence cross-venture handover — 14 December 2026
+
+InfraDefence is a separate proposed FPCC venture focused on critical infrastructure protection (CIP), OT cybersecurity and cyber resilience. SmartFarm is identified only as a potential farm asset/telemetry and operational-resilience use-case reference.
+
+**Boundary**
+- SmartFarm remains the reusable offline-first farm operating system for farm production and operational records.
+- InfraDefence is not a SmartFarm module, fork, replacement, data controller or assumed integration.
+- No SmartFarm code, persistence model, schemas, records, sensor data, credentials, secrets, deployment settings or customer information are to be copied, changed or exposed for InfraDefence.
+- No product integration or implementation is authorised by this handover.
+- Any future integration requires a separate product decision, data-contract and architecture review, IP/ownership check, privacy/security assessment, legal classification and explicit approval.
+
+**Potential use-case only**
+A future synthetic demonstration may describe a farm's water supply, borehole/pump assets, irrigation controls, energy supply, cold storage, connectivity and supplier access as dependencies in an infrastructure asset/risk register. This is not evidence that SmartFarm currently provides OT monitoring or cybersecurity protection.
+
+**Controls**
+- Synthetic data only for any prototype or demonstration.
+- Do not connect to live farm networks, sensors, PLCs, pumps or telemetry.
+- No active scanning, vulnerability assessment, cyber audit or incident response without written authority, safety approval and any required legal authorisations.
+- Preserve SmartFarm's existing offline-first, farmer-owned data, exportability and no-autonomous-control guardrails.
+- Do not introduce mandatory cloud accounts or sensor automation as a consequence of this relationship.
+
+**Primary venture handover:** https://github.com/faroukpandor/fpcc/blob/master/HANDOVER.md  
+**Legal/service classification gate:** https://linear.app/faroukpandor/issue/FAR-201/obtain-official-cybersecurity-act-commencement-order-and-nca-licensing
+
+This is a documentation-only portfolio relationship. No code, schema, data, deployment or customer environment has been changed.
