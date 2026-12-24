@@ -54,3 +54,12 @@ A future synthetic demonstration may describe a farm's water supply, borehole/pu
 **Legal/service classification gate:** https://linear.app/faroukpandor/issue/FAR-201/obtain-official-cybersecurity-act-commencement-order-and-nca-licensing
 
 This is a documentation-only portfolio relationship. No code, schema, data, deployment or customer environment has been changed.
+
+
+## 24 December 2026 — current priority and parallel execution update
+
+The 8 December orchestration/AgTech section below is a deferred capability track, not a new implementation instruction. The current next action remains verifying the exact master head, CI/build and Fields + Production Units foundation.
+
+**Prioritised queue:** P0 verify current code/CI and complete Fields + Production Units; P0 verify persistence/export/restore/offline conflict behaviour; P1 reconcile forage/feed data contract with the real Dexie/Zod schema and AgriSage boundary; P2 validate one consented farm workflow and owner demand; P3 only then assess reporting/decision support; P5 defer AI/IoT/autonomous control until reliability, safety, maintenance economics and human oversight are proven.
+
+**Parallel lanes:** foundation/CI; data integrity/offline; AgriSage data-contract coordination; farm-pilot validation; safety/governance. Independent research may proceed concurrently, but implementation dependencies and existing FAR-172/FAR-182 gates must be respected. Use synthetic data for agent tests. No live farm records, sensors, PLCs, pumps, hardware purchases, customer outreach or production deployment are authorised by this update.
